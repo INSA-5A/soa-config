@@ -3,7 +3,7 @@ spring:
     url: jdbc:mysql://${SOA_DB_HOST:${BDD_URL}}:${SOA_DB_PORT:${BDD_PORT}}/${BDD_010_DATABASE}?sslMode=REQUIRED 
     username: ${BDD_010_USERNAME}
     password: ${BDD_010_KEY}
-    driver-class-name: org.mysql.cj.jdbc.Driver
+    driver-class-name: com.mysql.cj.jdbc.Driver
 
   sql:
     init:
