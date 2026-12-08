@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: ${ARTICLE_DB_URL}
+    username: ${ARTICLE_DB_USERNAME}
+    password: ${ARTICLE_DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:article-schema.sql
+
