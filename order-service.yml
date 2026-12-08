@@ -1,11 +1,12 @@
 spring:
   datasource:
-    url: ${ORDER_DB_URL}
-    username: ${ORDER_DB_USERNAME}
-    password: ${ORDER_DB_PASSWORD}
-    driver-class-name: org.postgresql.Driver
+    url: jdbc:mysql://${SOA_DB_HOST:${BDD_URL}}:${SOA_DB_PORT:${BDD_PORT}}/${BDD_012_DATABASE}?sslMode=REQUIRED 
+    username: ${BDD_012_USERNAME}
+    password: ${BDD_012_KEY}
+    driver-class-name: org.mysql.cj.jdbc.Driver
 
   sql:
     init:
       mode: always
-      schema-locations: classpath:order-schema.sql
+      schema-locations: classpath:client-schema.sql
+
